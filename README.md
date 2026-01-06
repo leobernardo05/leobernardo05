@@ -1,16 +1,15 @@
-## Hi there 👋
+## 👋 Hi there, I'm Leonardo Bernardo
 
-<!--
-**leobernardo05/leobernardo05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Técnico em Informática formado pelo IFPE – Campus Garanhuns  
+💻 Desenvolvedor em formação com foco em Java e JavaScript  
+📚 Programação Orientada a Objetos e desenvolvimento de sistemas  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=leobernardo05&show_icons=true&theme=tokyonight" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=leobernardo05&layout=compact&theme=tokyonight" />
+
+</div>
