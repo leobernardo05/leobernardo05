@@ -9,6 +9,7 @@
 ### 👨‍💻 Sobre mim
 
 - 🎓 Técnico em Informática formado pelo **IFPE – Campus Garanhuns**
+- 🎓 Bacharelando em Ciencia da Computação pela **UFAPE - Campus Garanhuns**
 - 💻 Desenvolvedor em formação com foco em **Fullstack** com enfase em **Javascript, Java, React e Node.js**
 - 📚 Interesse em desenvolvimento de sistemas, lógica de programação e boas práticas
 - 🚀 Buscando evolução constante na área de tecnologia
@@ -42,15 +43,6 @@
 - Organização de código e boas práticas
 - Versionamento com Git e GitHub
 
----
-
-### 📈 Atividade no GitHub
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=leobernardo05&theme=tokyo-night&hide_border=true"
-  />
-</p>
 
 
 
